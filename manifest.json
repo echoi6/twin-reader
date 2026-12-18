@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Twin Reader",
+  "version": "1.0.0",
+  "description": "Select text in one O'Reilly tab and the matching paragraph (and sentence) lights up in the other-language tab.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://*.oreilly.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.oreilly.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Twin Reader",
+    "default_popup": "popup.html"
+  }
+}

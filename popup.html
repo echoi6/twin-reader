@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font: 13px system-ui, sans-serif; width: 250px; margin: 12px; }
+    h1 { font-size: 14px; margin: 0 0 10px; }
+    label { display: flex; gap: 8px; align-items: flex-start; margin: 8px 0; }
+    p { color: #666; font-size: 12px; margin: 10px 0 0; line-height: 1.4; }
+  </style>
+</head>
+<body>
+  <h1>Twin Reader</h1>
+  <label><input type="checkbox" id="enabled"> On</label>
+  <label><input type="checkbox" id="autoScroll"> Scroll the other tab to the match</label>
+  <label><input type="checkbox" id="sentences"> Highlight the matching sentence when possible</label>
+  <label><input type="checkbox" id="followLinks"> When I click a link, take the other tab there too</label>
+  <p>Select text, or Alt/Option+click, in either tab. Esc clears.<br>
+  Using Syncroll too? Turn off "Scroll the other tab" if the two fight each other.</p>
+  <script src="popup.js"></script>
+</body>
+</html>
